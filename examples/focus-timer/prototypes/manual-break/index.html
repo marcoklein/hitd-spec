@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Timer · Manual Break</title>
+  <link rel="stylesheet" href="../timer.css">
+  <script src="../timer.js" defer></script>
+</head>
+<body data-break-start="manual">
+  <main>
+    <header>
+      <p class="eyebrow">Design prototype · Option A</p>
+      <h1>Focus timer</h1>
+      <p>The timer waits for you to start the break after focus ends.</p>
+    </header>
+    <section class="timer" aria-label="Timer demo">
+      <p id="status" role="status">Ready to focus</p>
+      <p id="time" role="timer" aria-label="Time remaining">00:10</p>
+      <div class="controls">
+        <button id="primary" type="button">Start focus</button>
+        <button id="next-focus" class="secondary" type="button" hidden>Start another focus session</button>
+        <button id="reset" class="secondary" type="button" disabled>Reset demo</button>
+      </div>
+    </section>
+    <p class="demo-note">Demo timing: 10 seconds of focus, 5 seconds of break.</p>
+    <p><a href="../automatic-break/index.html">Compare: automatic break →</a></p>
+  </main>
+</body>
+</html>
