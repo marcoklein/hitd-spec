@@ -2,7 +2,7 @@
 
 **Design → Code.** The agent and the human agree on a change through a design written for human review. The agent implements the change only after the human approves that design and which revision they approved.
 
-📖 **[Read the HITD v0.1 draft specification → SPEC.md](SPEC.md)**
+📖 **[Read the HITD v0.2 draft specification → SPEC.md](SPEC.md)**
 
 ## What is HITD?
 
@@ -21,11 +21,11 @@ HITD is a design-gated, spec-first workflow. In spec-driven development terms it
 
 ## Start here
 
-- **[Specification (v0.1 draft)](SPEC.md)**: the normative description of design artifacts, review, approval, versioning, and conformance.
+- **[Specification (v0.2 draft)](SPEC.md)**: the normative description of design artifacts, review, approval, versioning, and conformance.
 - **[Focus timer example](examples/focus-timer/design.md)**: a short design with two interactive HTML prototypes comparing manual and automatic break starts. Open the prototypes directly in a browser:
   - [Manual break (Option A)](examples/focus-timer/prototypes/manual-break/index.html)
   - [Automatic break (Option B)](examples/focus-timer/prototypes/automatic-break/index.html)
-- **[Feedback from a real case on v0.1](proposals/feedback-v0.1/design.md)**: what a large change taught us about the draft, with suggested changes.
+- **[Feedback from a real case on v0.1](proposals/feedback-v0.1/design.md)**: what a large change taught us about the draft, and how it was incorporated into v0.2.
 - **[Review workbench proposal](proposals/review-workbench/design.md)**: a draft design for a local `hitd` CLI that turns a design folder into an interactive browser review. A clickable mockup is in [proposals/review-workbench/prototypes/workbench/index.html](proposals/review-workbench/prototypes/workbench/index.html).
 
 ## A minimal HITD change
@@ -38,7 +38,7 @@ hitd/<feature>/
     <variant>/index.html
 ```
 
-`design.md` is the single review entry point and aims for about 100 lines, generally staying under 200. Supporting material sits beside it and is linked from the design. Approval and the approved revision are recorded in `design.md`, tied to Git history, or in a review that explicitly approves a specific revision. See [SPEC.md](SPEC.md) for the full requirements.
+`design.md` is the single review entry point and aims for about 100 lines, generally staying under 200. Supporting material sits beside it and is linked from the design. A separate build plan for agents is optional and not part of the human review. Approval and the approved revision are recorded in `design.md`, tied to Git history, or in a review that explicitly approves a specific revision. See [SPEC.md](SPEC.md) for the full requirements.
 
 ## Repository layout
 
@@ -48,12 +48,12 @@ README.md                   entry point and overview
 CHANGELOG.md                version history of the specification
 CONTRIBUTING.md             how to propose and review changes
 examples/                   worked examples
-proposals/                  designs and prototypes for future tooling (not part of the spec)
+proposals/                  designs, feedback notes, and prototypes (not part of the spec)
 ```
 
 ## Status
 
-HITD is at **v0.1 draft**. The specification is not final; changes should keep it short, testable in practice, and grounded in real design reviews. See [CHANGELOG.md](CHANGELOG.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+HITD is at **v0.2 draft**. The specification is not final; changes should keep it short, testable in practice, and grounded in real design reviews. See [CHANGELOG.md](CHANGELOG.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

@@ -1,6 +1,6 @@
 # Human in the Design (HITD)
 
-**Version 0.1 · Draft**
+**Version 0.2 · Draft**
 
 Human in the Design (HITD) is a workflow for agent-assisted software development: **Design → Code**. The agent develops a design with the human, who reviews and shapes the proposed change. After the human approves the design, the agent implements it in production code.
 
@@ -31,11 +31,13 @@ In this specification, **MUST** marks a requirement, **SHOULD** marks a recommen
 | Goal and scope | What problem does the change solve, for whom, and what is out of scope? |
 | Intended behavior | What changes for users or systems, and how will we know it works? |
 | Key decisions | What approach is proposed, why, and which trade-offs or alternatives matter? |
-| Open questions and risks | What still needs a decision? What remains uncertain, and could it block implementation? |
+| Open questions and risks | What still needs a decision, who answers it, what do we assume until then, and what does it block (build, merge, or release)? What remains uncertain? |
 
 **MUST** The design states **Goal and scope** and **Intended behavior**. For **Key decisions** and **Open questions and risks**, it either states the relevant content or says that none apply.
 
-**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more. Supporting material sits next to the document, and the design points reviewers to the parts that matter.
+**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more. Supporting material sits next to the document, and the design points reviewers to the parts that matter. When a part of the change is useful on its own, split it into a separate design.
+
+**MAY** The design marks how sure a claim is: read in the code, reproduced, or assumed.
 
 **SHOULD** Section headings use these names: **Goal and scope**, **Intended behavior**, **Decision** (or **Key decisions**), and **Open questions and risks**. Readers, agents, and tools can then find them reliably.
 
@@ -43,7 +45,9 @@ In this specification, **MUST** marks a requirement, **SHOULD** marks a recommen
 
 **SHOULD** Proof-of-concept evidence says what was tested and what remains unproven.
 
-**MAY** Prototypes are built before approval. They stay small, disposable, and outside production source directories.
+**MAY** Prototypes are built before approval. They stay small, disposable, and outside production source directories. A full build of the plan as a test, without merging it, counts as a prototype.
+
+**MAY** A change has a separate plan for agents, describing the build steps. It is not part of the human review and needs no approval. If the plan and the design differ, the design applies.
 
 Approving a design informed by a prototype does not make the prototype production code.
 
@@ -57,11 +61,13 @@ Decisions that require judgment go to the human, with a recommendation and the t
 
 **SHOULD** Before approving, the reviewer can explain the design in their own words: **Who has the problem? Why does this approach fit? How will we know it works?**
 
+**SHOULD** Before a material change is approved, a reviewer or agent that did not take part in the design's reasoning checks the design independently.
+
 **SHOULD** Decisions reached in conversation or review comments are recorded in the design, so the approved version stands on its own.
 
 ## 4. Placement and versioning
 
-**MUST** The design is versioned in the same repository as the change. It is committed to the pull request that will later contain the implementation, or submitted as a separate design pull request. In the second case, the implementation pull request points to the approved revision.
+**MUST** The design is versioned. It is committed to the pull request that will later contain the implementation, submitted as a separate design pull request, or kept in another repository. Unless the design lives in the implementation pull request, the implementation pull request points to the approved revision.
 
 One possible layout:
 
@@ -98,9 +104,9 @@ A design is not a system specification, so link to it from the work item or pull
 
 **MAY** Open risks remain at approval.
 
-**MUST** The design separates risks the approver accepts from issues that still block implementation.
+**MUST** The design separates risks the approver accepts from issues that still block implementation, and says for each blocking issue what it blocks: build, merge, or release.
 
-**MUST** A blocking issue is resolved or explicitly accepted before the affected work starts.
+**MUST** A blocking issue is resolved or explicitly accepted before the work it blocks starts.
 
 Routine implementation decisions stay with the agent as long as they fit the approved design.
 
@@ -118,7 +124,7 @@ Look at implementation details only where risks remain, evidence is missing, or 
 
 ## 7. Conformance
 
-A change conforms to HITD v0.1 when its design artifact meets the requirements in Section 2, the design is versioned, human approval is tied to a specific design revision before production implementation, and any material design change is approved before affected work resumes. The implementation is assessed against that approved design.
+A change conforms to HITD v0.2 when its design artifact meets the requirements in Section 2, the design is versioned, human approval is tied to a specific design revision before production implementation, and any material design change is approved before affected work resumes. The implementation is assessed against that approved design.
 
 A change is non-conformant when a **MUST** in Section 2 is violated or approval is not tied to a specific revision. Deviations from a **SHOULD** are acceptable when justified.
 

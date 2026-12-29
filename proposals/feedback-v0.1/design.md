@@ -1,6 +1,6 @@
 # Feedback from a real case on HITD v0.1
 
-**Status:** Proposal · Not part of the specification
+**Status:** Incorporated into the v0.2 draft · Not part of the specification
 
 ## Goal and scope
 
@@ -10,8 +10,8 @@ systems, and money and goods at stake. The change had 29 decisions and roughly
 specification, but had not built it yet. This proposal collects what they
 found and suggests how to fold it into the next draft of the specification.
 
-It does not change `SPEC.md`. It is the starting point for the discussion and
-for the eventual pull request against the specification.
+The resulting changes are in the v0.2 draft of `SPEC.md`, with a changelog
+entry.
 
 ## What worked
 
@@ -100,7 +100,12 @@ short.
 
 ## Decision
 
-To be decided in review. Suggested first cut: items 1, 4, and 2 go into the
-next draft; items 5 and 6 as **SHOULD** / **MAY**; item 3 with the explicit
-statement that the plan is not part of human review; the prototype question
-gets its own discussion before the specification text changes.
+Incorporated into the v0.2 draft:
+
+- Items 1, 2, and 4 are in `SPEC.md`.
+- Items 5 and 6 are in as **SHOULD** and **MAY**.
+- Item 3 is in as a **MAY**, with the plan outside human review and the
+  design taking precedence.
+- The prototype question is answered in Section 2: a full build of the plan
+  as an unmerged test counts as a prototype.
+- No mandatory sections for security, logging, or money were added.
