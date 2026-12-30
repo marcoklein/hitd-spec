@@ -114,8 +114,8 @@ The [v0.2 draft](../../SPEC.md) adapts the feedback as follows:
 
 - Splitting is a review suggestion. Teams decide which parts need a shared decision.
 - Open questions include who decides, by when, interim assumptions, and any blocked stage.
-- Agent plans are optional. Material decisions stay in the design.
+- Agents can use a separate implementation plan. All material decisions stay in the design.
 - Cross-repository designs retain a link to the approved revision.
-- Independent checks are recommended for material changes. Evidence labels are examples.
-- Small experiments test assumptions before approval, as in the [agent sandbox](../../examples/agent-sandbox/design.md). Leaving a full implementation unmerged does not make it a prototype.
+- Independent review is recommended for changes with material or unclear impact. Evidence labels are optional.
+- Small experiments test assumptions before approval, as in the [agent sandbox](../../examples/agent-sandbox/design.md). Experimental code and prototypes stay outside production source directories. An unmerged implementation still requires prior approval.
 - No mandatory sections for security, logging, or money were added.

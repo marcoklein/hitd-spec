@@ -1,6 +1,8 @@
 # A coding agent on a shared server
 
-**Draft for review · HITD v0.2** · Adapted from a real infrastructure design, narrowed to the choice of runtime.
+**Status: Draft for review · HITD v0.2**
+
+Adapted from an infrastructure design, with the scope limited to runtime selection.
 
 ## Goal and scope
 
@@ -12,15 +14,15 @@ The agent can edit the project and run its tests. It cannot read other projects,
 
 ## Decision
 
-Use one container per project with gVisor. A separate virtual machine would let us give the agent its own guest operating system, but would add another system to maintain. The first question was whether gVisor would run on this server at all.
+Use one gVisor container per project with separate network restrictions. A virtual machine would give the agent its own guest operating system but add another system to maintain.
 
-**First experiment: can it run here?** A disposable container ran under gVisor on the target server without KVM. That was enough to keep gVisor in the design. It told us little about which services the agent could reach.
+**Can gVisor run on this server?** A disposable container ran under gVisor without KVM. Network isolation remained untested.
 
-**Second experiment: is the project isolated?** The test environment could still reach host services. We revised the design to require separate network restrictions. Starting a container successfully is insufficient evidence of isolation.
+**Is the project isolated?** The test environment could still reach host services. We added network restrictions to the design.
 
 ## Open questions and risks
 
-**Before build:** The server owner decides whether to proceed with gVisor. Assume the existing server for planning only.
+**Before implementation:** The server owner decides whether to proceed with gVisor. Assume the existing server for planning only.
 
 **Before release:** The implementer must demonstrate that project tests run while host administration services, host credentials, and other projects remain inaccessible. Until then, the sandbox is unsuitable for real projects.
 

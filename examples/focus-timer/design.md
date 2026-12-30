@@ -14,7 +14,7 @@ Help someone focus for 25 minutes and then take a five-minute break. The timer i
 
 ## Decision
 
-**When should the break start?** We recommend manual start. The behavior above assumes someone who looks away at the end of focus still wants the full five-minute break.
+**When should the break start?** We recommend starting the break manually so users get the full five minutes even if they miss the end of a focus session.
 
 | Option | What happens when focus ends | Trade-off |
 | --- | --- | --- |
@@ -23,12 +23,12 @@ Help someone focus for 25 minutes and then take a five-minute break. The timer i
 
 **Try both prototypes.** Open each demo and select **Start focus**. Look away for 16 seconds. The demos use 10 seconds of focus and 5 seconds of break. What can you do when you look back?
 
-**Expected result.** A still offers **Start break**. B already shows **Break complete**. This comparison shows the cost of looking away. It leaves background tab throttling and device sleep untested.
+**Expected result.** A still offers **Start break**. B already shows **Break complete**. This comparison leaves background tab throttling and device sleep untested.
 
 ## Open questions and risks
 
-**Before build.** The reviewer chooses A or B and decides whether a missed end-of-focus cue in a background tab is acceptable for this release. Until then, assume A and no background notification.
+**Before implementation:** The reviewer chooses A or B and decides whether to accept the risk that users miss the end-of-focus cue in a background tab. Until then, assume A and no background notification.
 
-**Before release.** The implementer verifies that the timer shows the correct state and remaining time on return from a background tab or sleep. For A, return six minutes after focus ends: the timer should still show **Focus complete** and offer the full break. A missed cue may be acceptable; a lost break would violate A.
+**Before release:** The implementer verifies the timer state and remaining time after a tab returns to the foreground or a device wakes up. Return six minutes after focus ends. With A, users must still see **Focus complete** and have the full break available. With B, they should see **Break complete**.
 
-**Approval: Pending.** Record the reviewer's decisions above and obtain approval of that revision before implementation starts.
+**Approval: Pending.** Update the intended behavior and risks to reflect the reviewer's decisions, then obtain approval of that revision.
