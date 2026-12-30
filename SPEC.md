@@ -102,7 +102,7 @@ A design is not a system specification, so link to it from the work item or pull
 
 **MAY** Open risks remain at approval.
 
-**MUST** The design separates risks the approver accepts from issues that still block implementation, and says for each blocking issue what it blocks: build, merge, or release.
+**MUST** The design distinguishes accepted risks from unresolved blockers and states which stage each blocker prevents: build, merge, or release.
 
 **MUST** A blocking issue is resolved or explicitly accepted before the work it blocks starts.
 
