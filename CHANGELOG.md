@@ -2,15 +2,16 @@
 
 ## v0.2 (Draft)
 
-- Incorporated feedback from a real case on v0.1 (`proposals/feedback-v0.1/design.md`):
-- Designs SHOULD split when a part is useful on its own.
-- Open questions state who answers, what is assumed until then, and what they block (build, merge, or release).
-- Designs MAY mark how sure a claim is: read in the code, reproduced, or assumed.
-- A full build of the plan as an unmerged test counts as a prototype.
-- Changes MAY have a separate plan for agents; it is not part of human review, and the design applies if they differ.
+Incorporates [feedback from a real case on v0.1](proposals/feedback-v0.1/design.md).
+
+- Designs can be split when parts can be reviewed and approved independently.
+- Open questions identify who decides, by when, what is assumed until then, and any blocked stage.
+- Small experiments and prototypes can inform the design before approval. Evidence SHOULD explain findings and limits.
+- Optional agent plans need no separate approval. Material decisions belong in the design.
 - A reviewer or agent that did not take part in the design's reasoning SHOULD check material designs independently before approval.
 - Designs may live in another repository when the implementation pull request points to the approved revision.
 - A blocking issue is resolved or accepted before the work it blocks (build, merge, or release) starts.
+- Conformance covers all applicable MUSTs, including assessing the implementation against the approved design.
 
 ## v0.1 (Draft)
 

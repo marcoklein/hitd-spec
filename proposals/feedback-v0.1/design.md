@@ -100,12 +100,12 @@ short.
 
 ## Decision
 
-Incorporated into the v0.2 draft:
+The [v0.2 draft](../../SPEC.md) adapts the feedback as follows:
 
-- Items 1, 2, and 4 are in `SPEC.md`.
-- Items 5 and 6 are in as **SHOULD** and **MAY**.
-- Item 3 is in as a **MAY**, with the plan outside human review and the
-  design taking precedence.
-- The prototype question is answered in Section 2: a full build of the plan
-  as an unmerged test counts as a prototype.
+- Splitting is a review suggestion. Teams decide which parts need a shared decision.
+- Open questions include who decides, by when, interim assumptions, and any blocked stage.
+- Agent plans are optional. Material decisions stay in the design.
+- Cross-repository designs retain a link to the approved revision.
+- Independent checks are recommended for material changes. Evidence labels are examples.
+- Small experiments test assumptions before approval, as in the [agent sandbox](../../examples/agent-sandbox/design.md). Leaving a full implementation unmerged does not make it a prototype.
 - No mandatory sections for security, logging, or money were added.

@@ -31,25 +31,23 @@ In this specification, **MUST** marks a requirement, **SHOULD** marks a recommen
 | Goal and scope | What problem does the change solve, for whom, and what is out of scope? |
 | Intended behavior | What changes for users or systems, and how will we know it works? |
 | Key decisions | What approach is proposed, why, and which trade-offs or alternatives matter? |
-| Open questions and risks | What still needs a decision, who answers it, what do we assume until then, and what does it block (build, merge, or release)? What remains uncertain? |
+| Open questions and risks | What remains uncertain? Who decides what, by when, and what do we assume until then? Does anything block build, merge, or release? |
 
 **MUST** The design states **Goal and scope** and **Intended behavior**. For **Key decisions** and **Open questions and risks**, it either states the relevant content or says that none apply.
 
-**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more. Supporting material sits next to the document, and the design points reviewers to the parts that matter. When a part of the change is useful on its own, split it into a separate design.
+**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more. Supporting material sits next to the document, and the design points reviewers to the parts that matter.
 
-**MAY** The design marks how sure a claim is: read in the code, reproduced, or assumed.
+If a change is hard to review as a whole, consider splitting it into parts that can be reviewed and approved independently.
 
 **SHOULD** Section headings use these names: **Goal and scope**, **Intended behavior**, **Decision** (or **Key decisions**), and **Open questions and risks**. Readers, agents, and tools can then find them reliably.
 
 **MAY** The design uses user flows, diagrams, screenshots, interactive prototypes, or proof-of-concept evidence. For each supporting artifact, it says what the reviewer should look at and which decision it informs.
 
-**SHOULD** Proof-of-concept evidence says what was tested and what remains unproven.
+**MAY** Before approval, the team uses small, disposable experiments or prototypes to test assumptions and uncover risks as the design evolves. They stay outside production source directories. Design approval does not make a prototype production code.
 
-**MAY** Prototypes are built before approval. They stay small, disposable, and outside production source directories. A full build of the plan as a test, without merging it, counts as a prototype.
+**SHOULD** Evidence says what was tested, what was learned, and what remains unproven. For example, a design can distinguish what was observed in code, reproduced in a test, or assumed.
 
-**MAY** A change has a separate plan for agents, describing the build steps. It is not part of the human review and needs no approval. If the plan and the design differ, the design applies.
-
-Approving a design informed by a prototype does not make the prototype production code.
+**MAY** A separate build plan for agents needs no human review or approval. Material decisions belong in the design. The approved design takes precedence.
 
 ## 3. Design review
 
@@ -116,7 +114,7 @@ Routine implementation decisions stay with the agent as long as they fit the app
 
 ## 6. Implementation review
 
-The approved design is the reference for judging the result.
+**MUST** The implementation is assessed against the approved design.
 
 **SHOULD** Implementation review starts from the design and from evidence that the agreed behavior works: a test result, a screenshot, a reproducible scenario.
 
@@ -124,9 +122,7 @@ Look at implementation details only where risks remain, evidence is missing, or 
 
 ## 7. Conformance
 
-A change conforms to HITD v0.2 when its design artifact meets the requirements in Section 2, the design is versioned, human approval is tied to a specific design revision before production implementation, and any material design change is approved before affected work resumes. The implementation is assessed against that approved design.
-
-A change is non-conformant when a **MUST** in Section 2 is violated or approval is not tied to a specific revision. Deviations from a **SHOULD** are acceptable when justified.
+A change conforms to HITD v0.2 when it meets all applicable **MUST** requirements. Deviations from a **SHOULD** are acceptable when justified.
 
 ## See also
 
