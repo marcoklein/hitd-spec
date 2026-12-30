@@ -98,40 +98,9 @@ meaning of Section 2 and needs a changelog entry.
 These observations come from existing design, review, and verification notes.
 We did not rerun tests or audit every approval.
 
-### Product UI: review decisions in context
-
-A design for a new section on an existing page linked desktop, mobile, and
-empty-state prototypes that reused the app's layout. The review recorded
-decisions on wording, placement, and missing dates before implementation. The
-prototype used sample data. Post-deployment notes separately record checks of
-the counts, links, and empty state.
-
-**Takeaway:** A prototype can make the product decision reviewable without an
-implementation diff. Use it for what a reviewer can judge from the mockup and
-record separately what was verified on the working system (§§2 and 6).
-
-### Operations software: split the review and name the gates
-
-One change separated server behavior from its operator UI. The UI could be
-reviewed against the server contract even though the two shipped together. A
-separate import design distinguished implementation approval, test acceptance,
-and production cutover. Its notes reported that native acceptance was still
-open; local tests alone did not establish it.
-
-**Takeaway:** Split where a part can be reviewed and approved independently;
-separate delivery is unnecessary (§2). State which stage each unresolved issue
-blocks so design approval does not imply readiness for release (§5).
-
-### Server infrastructure: a successful start is a limited result
-
-A small test showed that a container runtime worked on the intended server.
-A follow-up check showed that the test environment could still reach host
-services, so the design called for additional isolation. The design was still
-awaiting approval; the tests did not establish production readiness. See the
-[agent sandbox example](../../examples/agent-sandbox/design.md).
-
-**Takeaway:** Test one assumption at a time during design, record what the
-result changes, and leave the unproven part visible (§2).
+- [Product UI](product-ui.md): review UI decisions in context and verify the working behavior separately.
+- [Operations software](operations-software.md): split the review and identify which stage each open issue blocks.
+- [Server infrastructure](server-infrastructure.md): record what a prototype establishes and what remains unproven.
 
 ## What not to add
 
