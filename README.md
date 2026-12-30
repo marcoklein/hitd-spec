@@ -39,7 +39,7 @@ hitd/<feature>/
     <variant>/index.html
 ```
 
-`design.md` is the single review entry point and aims for about 100 lines, generally staying under 200. Supporting material sits beside it and is linked from the design. A separate build plan for agents is optional and not part of the human review. Approval and the approved revision are recorded in `design.md`, tied to Git history, or in a review that explicitly approves a specific revision. See [SPEC.md](SPEC.md) for the full requirements.
+`design.md` stands on its own for review and aims for about 100 lines, generally staying under 200. Reviewers can follow links or ask an agent for more detail. A separate build plan for agents is optional and not part of the human review. Approval and the approved revision are recorded in `design.md`, tied to Git history, or in a review that explicitly approves a specific revision. See [SPEC.md](SPEC.md) for the full requirements.
 
 ## Repository layout
 

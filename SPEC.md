@@ -22,7 +22,7 @@ In this specification, **MUST** marks a requirement, **SHOULD** marks a recommen
 
 **MUST** A HITD change has a single review entry point named `design.md`. It is written for human readability.
 
-**MUST** A reviewer can understand the proposed change and its implications from `design.md` and the material it links, without reading an implementation diff or production code.
+**MUST** `design.md` alone gives a reviewer enough context to understand the proposed change and its implications and decide whether to approve it. It summarizes any evidence the decision depends on.
 
 **MUST** The design makes clear:
 
@@ -35,13 +35,13 @@ In this specification, **MUST** marks a requirement, **SHOULD** marks a recommen
 
 **MUST** The design states **Goal and scope** and **Intended behavior**. For **Key decisions** and **Open questions and risks**, it either states the relevant content or says that none apply.
 
-**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more. Supporting material sits next to the document, and the design points reviewers to the parts that matter.
+**SHOULD** The design is about 100 lines and stays under 200 unless the decision needs more.
 
 If a change is hard to review as a whole, consider splitting it into parts that can be reviewed and approved independently.
 
 **SHOULD** Section headings use these names: **Goal and scope**, **Intended behavior**, **Decision** (or **Key decisions**), and **Open questions and risks**. Readers, agents, and tools can then find them reliably.
 
-**MAY** The design uses user flows, diagrams, screenshots, interactive prototypes, or proof-of-concept evidence. For each supporting artifact, it says what the reviewer should look at and which decision it informs.
+**MAY** The design links to supporting material such as diagrams, prototypes, or test evidence. Reviewers can inspect it or ask an agent to explain details across the design and its supporting material.
 
 **MAY** Before approval, the team uses small, disposable experiments or prototypes to test assumptions and uncover risks as the design evolves. They stay outside production source directories. Design approval does not make a prototype production code.
 
@@ -59,7 +59,7 @@ Decisions that require judgment go to the human, with a recommendation and the t
 
 **SHOULD** Before approving, the reviewer can explain the design in their own words: **Who has the problem? Why does this approach fit? How will we know it works?**
 
-**SHOULD** Before a material change is approved, a reviewer or agent that did not take part in the design's reasoning checks the design independently.
+**SHOULD** Before a significant change is approved, a reviewer or agent that did not help develop the design independently reviews `design.md`.
 
 **SHOULD** Decisions reached in conversation or review comments are recorded in the design, so the approved version stands on its own.
 

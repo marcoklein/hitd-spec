@@ -3,12 +3,13 @@
 ## v0.2 (Draft)
 
 - Incorporate [feedback from real cases](proposals/feedback-v0.1/design.md): the original v0.1 feedback and observations from product, operations, and infrastructure design work.
+- `design.md` MUST stand on its own for approval. Linked material is available for deeper questions.
 
 - Designs can be split when parts can be reviewed and approved independently.
 - Open questions identify who decides, by when, what is assumed until then, and any blocked stage.
 - Small experiments and prototypes can inform the design before approval. Evidence SHOULD explain findings and limits.
 - Optional agent plans need no separate approval. Material decisions belong in the design.
-- A reviewer or agent that did not take part in the design's reasoning SHOULD check material designs independently before approval.
+- For significant changes, a reviewer or agent who did not help develop the design SHOULD independently review `design.md` before approval.
 - Designs may live in another repository when the implementation pull request points to the approved revision.
 - A blocking issue is resolved or accepted before the work it blocks (build, merge, or release) starts.
 - Conformance covers all applicable MUSTs, including assessing the implementation against the approved design.
