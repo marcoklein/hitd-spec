@@ -7,11 +7,11 @@
 
 - Designs can be split when parts can be reviewed and approved independently.
 - Open questions identify who decides, by when, what is assumed until then, and any blocked stage.
-- Small experiments and prototypes can inform the design before approval. Evidence SHOULD explain findings and limits.
+- Small experiments and prototypes can inform the design before approval. Prototypes MUST stay outside production source directories. Leaving a full implementation unmerged does not make it a prototype. Evidence SHOULD explain findings and limits.
 - Optional agent plans need no separate approval. Material decisions belong in the design.
-- For significant changes, a reviewer or agent who did not help develop the design SHOULD independently review `design.md` before approval.
+- For changes with material or unclear impact, a reviewer or agent who did not help develop the design SHOULD independently review `design.md` before approval.
 - Designs may live in another repository when the implementation pull request points to the approved revision.
-- A blocking issue is resolved or accepted before the work it blocks (build, merge, or release) starts.
+- A blocking issue is resolved or explicitly accepted by the designated decision-maker before the work it blocks (build, merge, or release) starts.
 - Conformance covers all applicable MUSTs, including assessing the implementation against the approved design.
 
 ## v0.1 (Draft)

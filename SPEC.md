@@ -43,7 +43,9 @@ If a change is hard to review as a whole, consider splitting it into parts that 
 
 **MAY** The design links to supporting material such as diagrams, prototypes, or test evidence. Reviewers can inspect it or ask an agent to explain details across the design and its supporting material.
 
-**MAY** Before approval, the team uses small, disposable experiments or prototypes to test assumptions and uncover risks as the design evolves. They stay outside production source directories. Design approval does not make a prototype production code.
+**MAY** Before approval, the team uses small, disposable experiments or prototypes to test assumptions and uncover risks as the design evolves.
+
+**MUST** Prototypes stay outside production source directories. Leaving a full implementation unmerged does not make it a prototype.
 
 **SHOULD** Evidence says what was tested, what was learned, and what remains unproven. For example, a design can distinguish what was observed in code, reproduced in a test, or assumed.
 
@@ -59,7 +61,7 @@ Decisions that require judgment go to the human, with a recommendation and the t
 
 **SHOULD** Before approving, the reviewer can explain the design in their own words: **Who has the problem? Why does this approach fit? How will we know it works?**
 
-**SHOULD** Before a significant change is approved, a reviewer or agent that did not help develop the design independently reviews `design.md`.
+**SHOULD** Before a change with material or unclear impact is approved, a reviewer or agent that did not help develop the design independently reviews `design.md`.
 
 **SHOULD** Decisions reached in conversation or review comments are recorded in the design, so the approved version stands on its own.
 
@@ -104,7 +106,7 @@ A design is not a system specification, so link to it from the work item or pull
 
 **MUST** The design distinguishes accepted risks from unresolved blockers and states which stage each blocker prevents: build, merge, or release.
 
-**MUST** A blocking issue is resolved or explicitly accepted before the work it blocks starts.
+**MUST** A blocking issue is resolved or explicitly accepted by the designated decision-maker before the work it blocks starts.
 
 Routine implementation decisions stay with the agent as long as they fit the approved design.
 

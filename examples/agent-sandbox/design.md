@@ -22,6 +22,6 @@ Use one container per project with gVisor. A separate virtual machine would let 
 
 **Before build:** The server owner decides whether to proceed with gVisor. Assume the existing server for planning only.
 
-**Before release:** The implementer must demonstrate that project tests run while host administration services and other projects remain inaccessible. Until then, the sandbox is unsuitable for real projects.
+**Before release:** The implementer must demonstrate that project tests run while host administration services, host credentials, and other projects remain inaccessible. Until then, the sandbox is unsuitable for real projects.
 
 **Approval: Pending.**
