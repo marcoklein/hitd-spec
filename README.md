@@ -26,7 +26,7 @@ HITD is a design-gated, spec-first workflow. In spec-driven development terms it
   - [Manual break (Option A)](examples/focus-timer/prototypes/manual-break/index.html)
   - [Automatic break (Option B)](examples/focus-timer/prototypes/automatic-break/index.html)
 - **[Agent sandbox example](examples/agent-sandbox/design.md)**: two small experiments show why a runtime that works on a server may still need additional isolation.
-- **[Feedback from a real case on v0.1](proposals/feedback-v0.1/design.md)**: what a large change taught us about the draft, and how it was incorporated into v0.2.
+- **[Feedback from real cases](proposals/feedback-v0.1/design.md)**: the original v0.1 feedback, additional observations from real projects, and how they informed v0.2.
 - **[Review workbench proposal](proposals/review-workbench/design.md)**: a draft design for a local `hitd` CLI that turns a design folder into an interactive browser review. A clickable mockup is in [proposals/review-workbench/prototypes/workbench/index.html](proposals/review-workbench/prototypes/workbench/index.html).
 
 ## A minimal HITD change

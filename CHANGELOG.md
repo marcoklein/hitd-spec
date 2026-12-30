@@ -2,7 +2,7 @@
 
 ## v0.2 (Draft)
 
-Incorporates [initial feedback from a real-world application of v0.1](proposals/feedback-v0.1/design.md). The draft was also checked against design artifacts from other projects.
+- Incorporate [feedback from real cases](proposals/feedback-v0.1/design.md): the original v0.1 feedback and observations from product, operations, and infrastructure design work.
 
 - Designs can be split when parts can be reviewed and approved independently.
 - Open questions identify who decides, by when, what is assumed until then, and any blocked stage.
